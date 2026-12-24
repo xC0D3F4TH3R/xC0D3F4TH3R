@@ -31,7 +31,7 @@
 <img align="right" width="270" src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ba.gif">
 
 ```yaml
-name:     Aryan Tomar
+name:     ArY4NØx
 role:     Student & self-learner in cybersecurity
 learning: Penetration Testing · AI/ML · Reverse Engineering · Malware Analysis & Dev
 level:    Beginner → Intermediate, depending on the topic
