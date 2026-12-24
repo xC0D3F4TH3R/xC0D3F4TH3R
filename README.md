@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,25:330000,50:660000,75:990000,100:FF0000&height=260&section=header&text=ARYAN%20TOMAR&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Learning%20Security%2C%20One%20Layer%20at%20a%20Time&descAlignY=52&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,25:330000,50:660000,75:990000,100:FF0000&height=260&section=header&text=ArY4NØx&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Learning%20Security%2C%20One%20Layer%20at%20a%20Time&descAlignY=52&descSize=18" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=FF0000&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Learning+Penetration+Testing+%F0%9F%95%B5%EF%B8%8F;Exploring+AI+%2B+Cybersecurity+%F0%9F%A4%96;Reverse+Engineering+Binaries+%F0%9F%94%8D;Malware+Analysis+%26+Dev+(Lab-Only)+%F0%9F%A7%AC;Still+Learning.+Still+Building.+%E2%9A%A1" alt="Typing SVG" />
 
